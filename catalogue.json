@@ -1,0 +1,12 @@
+[
+  {
+    "title": "Mapping the links between research papers",
+    "slug": "citation-network",
+    "kind": "Interactive visualisation",
+    "source": "OpenAlex",
+    "snapshot": "2026-11-16",
+    "url": "https://vectorai.au/research/citation-network/",
+    "version": "1.0.0",
+    "download": "https://vectorai.au/research/citation-network/citation-network.zip"
+  }
+]
