@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "Please cite the accompanying report using the preferred citation."
+type: dataset
+title: "The Timing of Drug Shortage Reporting in Canada — aggregate tables"
+authors:
+  - name: "Vector Research"
+version: "1.0.0"
+date-released: 2026-12-16
+url: "https://vectorai.au/research/canada-drug-shortage-reporting/"
+preferred-citation:
+  type: report
+  title: "The Timing of Drug Shortage Reporting in Canada"
+  authors:
+    - name: "Vector Research"
+  year: 2026
+  number: "VR-2026-001"
+  url: "https://vectorai.au/research/canada-drug-shortage-reporting/"
