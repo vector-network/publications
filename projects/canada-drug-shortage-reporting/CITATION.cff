@@ -4,7 +4,7 @@ type: dataset
 title: "The Timing of Drug Shortage Reporting in Canada — aggregate tables"
 authors:
   - name: "Vector Research"
-version: "1.0.0"
+version: "1.0.1"
 date-released: 2026-12-16
 url: "https://vectorai.au/research/canada-drug-shortage-reporting/"
 preferred-citation:

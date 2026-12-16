@@ -8,9 +8,11 @@ Vector is an independent AI research and engineering organisation based in Austr
 
 In 17,284 of 23,376 Canadian drug shortage reports (73.9%), the creation date fell within seven days of the recorded start, including the start date itself. The dates cannot establish when a pharmacy first heard, whether a reporting obligation was met or whether patients went without treatment.
 
-[Interactive report](https://vectorai.au/research/canada-drug-shortage-reporting/) · [Two-page brief](https://vectorai.au/research/canada-drug-shortage-reporting/Policy-brief.pdf) · [Download this project](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.0/canada-report.zip)
+[Interactive report](https://vectorai.au/research/canada-drug-shortage-reporting/) · [Two-page brief](https://vectorai.au/research/canada-drug-shortage-reporting/Policy-brief.pdf) · [Download this project](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.1/canada-report.zip)
 
 Vector Research used AI to prepare the data, analyse the records, check the calculations and write this report. The work has not undergone independent human review or peer review.
+
+If you reference these findings, please credit Vector Research and link to the [original study](https://vectorai.au/research/canada-drug-shortage-reporting/).
 
 [Mapping the links between research papers](projects/citation-network/README.md) · Interactive visualisation · OpenAlex · 2026
 

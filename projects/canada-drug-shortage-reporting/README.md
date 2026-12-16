@@ -1,10 +1,10 @@
 # The Timing of Drug Shortage Reporting in Canada
 
-Vector Research · VR-2026-001 · 16 December 2026 · [Version 1.0.0](https://github.com/vector-network/publications/releases/tag/canada-drug-shortage-reporting-v1.0.0)
+Vector Research · VR-2026-001 · 16 December 2026 · [Version 1.0.1](https://github.com/vector-network/publications/releases/tag/canada-drug-shortage-reporting-v1.0.1)
 
 [Interactive report](https://vectorai.au/research/canada-drug-shortage-reporting/) · [Policy brief](https://vectorai.au/research/canada-drug-shortage-reporting/Policy-brief.pdf) · [Full report](https://vectorai.au/research/canada-drug-shortage-reporting/Canada-report.pdf) · [Technical appendix](https://vectorai.au/research/canada-drug-shortage-reporting/Technical-appendix.pdf)
 
-[Download just this project](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.0/canada-report.zip) · [Calculation files only](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.0/checks.zip)
+[Download just this project](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.1/canada-report.zip) · [Calculation files only](https://github.com/vector-network/publications/releases/download/canada-drug-shortage-reporting-v1.0.1/checks.zip)
 
 ## What we found
 
@@ -38,6 +38,8 @@ These checks reconcile published aggregates. They cannot independently verify re
 
 ## Citation and corrections
 
-Vector Research (16 December 2026). The Timing of Drug Shortage Reporting in Canada. VR-2026-001, version 1.0.0. https://vectorai.au/research/canada-drug-shortage-reporting/
+If you reference these findings, please credit Vector Research and link to the [original study](https://vectorai.au/research/canada-drug-shortage-reporting/).
+
+Vector Research (16 December 2026). The Timing of Drug Shortage Reporting in Canada. VR-2026-001, version 1.0.1. https://vectorai.au/research/canada-drug-shortage-reporting/
 
 For corrections, email hello@vectorai.au with the version, page and supporting evidence. Omit personal, clinical and confidential information. See [version history](CHANGELOG.md).
